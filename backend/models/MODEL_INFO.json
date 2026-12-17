@@ -1,0 +1,6 @@
+{
+  "base_weights": "yolov8n.pt",
+  "epochs_requested": 25,
+  "imgsz": 416,
+  "data": "C:\\Users\\SHREYA\\Downloads\\pothole-detection-system\\pothole-detection-system\\backend\\datasets\\pothole\\data.yaml"
+}

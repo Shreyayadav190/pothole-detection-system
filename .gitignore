@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# Secrets and local data
+.env
+backend/pothole.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+# Datasets and weights (large; document the source instead)
+backend/datasets/*
+!backend/datasets/.gitkeep
+backend/models/*.pt
+backend/training/runs/
+*.pt
+*.onnx
+# Node
+node_modules/
+frontend/dist/
+frontend/.env

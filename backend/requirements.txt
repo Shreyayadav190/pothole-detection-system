@@ -1,0 +1,21 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic[email]==2.10.4
+pydantic-settings==2.7.0
+SQLAlchemy==2.0.36
+bcrypt==4.2.1
+PyJWT==2.10.1
+numpy<2.3
+opencv-python-headless==4.10.0.84
+Pillow
+vaderSentiment==3.3.2
+# --- AI stack (large downloads; needed for real detection / transformer sentiment) ---
+ultralytics>=8.3.0
+torch
+transformers>=4.44
+albumentations
+scikit-learn
+# --- testing ---
+pytest
+httpx
