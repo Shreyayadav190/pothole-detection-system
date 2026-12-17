@@ -1,15 +1,13 @@
 # RoadWatch AI: pothole detection, severity and repair-planning system
 
-# Pothole Detection System
-
 A full-stack pothole detection and reporting platform. Citizens upload road photos and complaints, a YOLO model detects potholes, and the system estimates severity, scores priority, and suggests repair guidance for road authorities through an admin dashboard.
 
 > **Honest status:** the code is complete and the automated tests pass, but **no trained pothole model is included**. You must download a dataset and train it (Steps 5-7). Until `backend/models/best.pt` exists, `/api/detect` returns a clear "model unavailable" error and reports are saved without image analysis. Nothing is faked.
 
 ## Screenshots
 
-![Dashboard](docs/dashboard.png)
-![Detection page](docs/detect.png)
+![Dashboard](docs/Screenshot%202026-11-12%20122949.png)
+![Detection page](docs/Screenshot%202026-11-12%20122847.png)
 
 ## Features
 
